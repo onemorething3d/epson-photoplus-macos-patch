@@ -7,7 +7,10 @@
 ![Epson Photo+ 4.0.4.0 쉬운 설치 가이드](./%EC%84%A4%EC%B9%98%EA%B0%80%EC%9D%B4%EB%93%9C.png)
 
 ## 다운로드
-- **[Epson-PhotoPlus-Patch-4.0.4.0.zip 다운로드 (Releases)](https://github.com/onemorething3d/epson-photoplus-macos-patch/releases/latest)**
+1. **Epson Photo+ 4.0.4.0 (macOS) 공식 설치 파일** — [Epson 공식 다운로드 페이지 (ID: 44474)](https://www.epson.jp/dl_soft/readme/44474.htm)
+   - 파일명: `EpsonPhotoPlus_404_21.dmg` (버전 **`4.0.4.0`** — 이 패치는 정확히 이 버전 전용입니다)
+   - *(이미 4.0.4.0이 설치돼 있다면 다시 받을 필요 없습니다)*
+2. **패치 스크립트** — [Epson-PhotoPlus-Patch-4.0.4.0.zip 다운로드 (Releases)](https://github.com/onemorething3d/epson-photoplus-macos-patch/releases/latest)
 
 ## 속도 개선 결과 (Apple Silicon / Rosetta 2 기준)
 | 단계 | 설명 | 실행 시간 |
